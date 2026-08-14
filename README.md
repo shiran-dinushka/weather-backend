@@ -19,5 +19,5 @@ Backend API for a weather application built with Node.js and Express.js.
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone [YOUR_REPOSITORY_URL](https://github.com/shiran-dinushka/weather-backend.git)
 cd weather-backend
